@@ -2,14 +2,14 @@
 // (make.fun bounty u-coral-puffin-64-5894-one-line-2027-20187d89)
 //
 // The entry is one bold 2027 prediction: Bitcoin hits $250,000 and the
-// headline that kept calling it a bubble ends up bought by it — a
-// specific number, a twist, no hedging, 106 characters.
+// last newspaper still calling it a bubble gets bought with one coin —
+// a specific number, one tense, a joke in "one coin", 96 characters.
 //
 // The program writes that line, exactly as-is, to /output/entry.txt.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "Bitcoin hits $250,000 in 2027, and the headline will call it a bubble right up until it buys the newsroom.";
+  "Bitcoin hits $250,000 in 2027; the last newspaper calling it a bubble gets bought with one coin.";
 
 if (LINE.length < 1 || LINE.length > 200) {
   throw new Error(`line must be 1-200 chars, got ${LINE.length}`);
